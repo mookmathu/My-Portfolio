@@ -1179,7 +1179,7 @@
 
 
   <!-- /////////////////////////////////////////////////////////////////////////////////// -->
-  <!-- Transcript Modal -->
+    <!-- Transcript Modal -->
   <div class="transcript-modal-container" data-transcript-modal>
     <div class="transcript-overlay" data-transcript-overlay></div>
     <div class="transcript-modal">
@@ -1197,13 +1197,16 @@
       </div>
       <div class="transcript-modal-body">
         <div class="transcript-img-wrapper">
-          <img src="./assets/images/transcript.pdf" alt="Official Transcript - Kasetsart University"
-            class="transcript-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-          <div class="transcript-placeholder" style="display:none;">
-            <ion-icon name="document-text-outline"></ion-icon>
-            <p>Transcript image not found</p>
-            <small>Place your transcript image at:<br><code>./assets/images/transcript.pdf</code></small>
-          </div>
+          <object data="./assets/images/transcript.pdf#toolbar=0&navpanes=0"
+                  type="application/pdf"
+                  class="transcript-pdf"
+                  aria-label="Official Transcript - Kasetsart University">
+            <div class="transcript-placeholder">
+              <ion-icon name="document-text-outline"></ion-icon>
+              <p>ไม่สามารถแสดง PDF ในเบราว์เซอร์นี้ได้</p>
+              <a href="./assets/images/transcript.pdf" target="_blank" rel="noopener">เปิดดูไฟล์ PDF</a>
+            </div>
+          </object>
         </div>
       </div>
       <div class="transcript-modal-footer">
@@ -1211,7 +1214,7 @@
           <ion-icon name="lock-closed-outline"></ion-icon>
           Current Academic Record
         </span>
-        <a href="./assets/images/transcript.pdf" download class="transcript-download-btn" target="_blank" rel="noopener">
+        <a href="./assets/images/transcript.pdf" class="transcript-download-btn" target="_blank" rel="noopener">
           <ion-icon name="search-outline"></ion-icon>
           Zoom
         </a>
